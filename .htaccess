@@ -1,0 +1,3 @@
+RewriteEngine On
+
+RewriteRule ^rute/([a-z0-9-]+)/?$ template/rute.php?slug=$1 [L,QSA]
