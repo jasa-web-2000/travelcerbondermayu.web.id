@@ -31,7 +31,7 @@ require_once __DIR__ . '/helper.php';
   <meta property="og:description" content="<?= $desc ?>" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="<?= $domain ?>" />
-  <meta property="og:image" content="<?= $domain . ($logoShared ?? $logo) ?>" />
+  <meta property="og:image" content="<?= $domain . ($baner ?? $logo) ?>" />
 
   <link rel="apple-touch-icon" href="<?= $domain . $logo ?>" />
   <link rel="icon" size="16x16" href="<?= $domain . $logo ?>" />
@@ -57,7 +57,7 @@ require_once __DIR__ . '/helper.php';
 
 <body class="font-poppins text-slate-700 overflow-x-hidden">
 
-  <?= require_once __DIR__ . '/template/header.php'; ?>
+  <?php require_once __DIR__ . '/template/header.php'; ?>
 
 
   <main class="overflow-x-hidden">
@@ -78,13 +78,13 @@ require_once __DIR__ . '/helper.php';
         style="background-image: url(<?= $domain . $bg_hero ?>)"
         class="py-10 lg:py-7 bg-fixed bg-contain bg-center rounded-lg relative">
         <div
-          class="absolute rounded-lg inset-0 bg-[radial-gradient(rgb(0_0_0_/_0.9),rgb(0_0_0_/_0.7))] md:bg-[radial-gradient(rgb(0_0_0_/_0.6),rgb(0_0_0_/_0.7))] from-0% via-50% to-100%">
+          class="absolute rounded-lg inset-0 bg-[radial-gradient(rgb(0_0_0_/_0.7),rgb(0_0_0_/_0.85))]  from-0% via-50% to-100%">
         </div>
         <div
           class="grid grid-cols-12 [&>div]:col-span-full items-center gap-y-6">
           <div class="md:!col-span-7 p-5 md:p-10 md:-top-10 lg:p-20 z-10 sm:max-w-[600px] lg:max-w-full">
             <h1
-              class="max-w-[400px] mb-3 text-white text-3xl leading-[40px] md:text-[40px] md:leading-[50px] lg:text-5xl lg:leading-[70px] font-bold text-left">
+              class="max-w-[400px] mb-3 text-white text-[25px] leading-[35px] md:text-[30px] md:leading-[40px] lg:text-[35px] lg:leading-[45px] font-bold text-left">
               <?= $title ?>
             </h1>
             <p class="desc text-[17px] leading-7 !text-slate-300 !mb-5"><?= $desc; ?>.</p>
@@ -260,7 +260,12 @@ require_once __DIR__ . '/helper.php';
             </h2>
             <p
               class="max-w-lg text-base text-indigo-100 mx-auto mt-4 sm:text-lg">
-              Silakan menghubungi kami untuk berkonsultasi mengenai kebutuhan perjalanan Anda. Kami siap memberikan informasi dan solusi layanan travel yang sesuai dengan kebutuhan, dengan mengutamakan kenyamanan, keamanan, serta efisiensi perjalanan. </p>
+              Cari travel Jabodetabek ke Cirebon, Indramayu, Subang? Kami jemput di depan pintu.
+            </p>
+            <p
+              class="max-w-lg text-base text-indigo-100 mx-auto mt-4 sm:text-lg">
+
+              Dari kota ke pantai utara Jawa Barat, cukup satu pesan. Kami datang tepat waktu, jalur sudah kami hafal, dan Anda tinggal duduk santai menikmati perjalanannya.</p>
           </div>
           <div
             class="flex justify-center gap-4 mt-8 sm:flex-row sm:items-center sm:gap-5">
@@ -365,9 +370,10 @@ require_once __DIR__ . '/helper.php';
           </p>
         </div>
 
-        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8 ">
+
+        <ul class="list-decimal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8 ">
           <?php foreach ($rute as $item) : ?>
-            <li class="rounded-xl border border-slate-200 border-b-4 border-primary shadow-md bg-white p-5 hover:shadow-xl transition-shadow">
+            <li class="list-inside list-item rounded-xl border border-b-4 border-primary shadow-md bg-white p-5 hover:shadow-xl transition-shadow">
 
               <a class="flex items-center gap-4" href="<?= $domain ?>rute/<?= slugify($item) ?>" title="<?= $item ?>">
 
@@ -404,7 +410,7 @@ require_once __DIR__ . '/helper.php';
           <div class="text-center inner-container">
             <h2 class="line-h2">Lokasi Travel Populer</h2>
             <p class="desc">
-              Kunjungi lokasi-lokasi travel populer bersama <?= $brand ?> dan rasakan pengalaman perjalanan yang seru, nyaman, serta penuh momen tak terlupakan!
+              Jelajahi rute Jabodetabek ke Cirebon, Indramayu, dan Subang bersama <?= $brand ?>. Berangkat tepat waktu, sampai dengan tenang.
             </p>
           </div>
           <div
@@ -445,39 +451,22 @@ require_once __DIR__ . '/helper.php';
           </div>
           <div class="col-span-full md:!col-span-1">
             <div class="text inner-container">
-              <h2 class="line-h2 left-12 text-slate-50 before:!bg-blue-300 after:!bg-blue-300"><?= $brand ?></h2>
+              <h2 class="line-h2 left-12 text-slate-50 before:!bg-blue-300 after:!bg-blue-300">Web Resmi <?= $brand ?></h2>
 
               <p class="desc text-justify !text-slate-300 !mb-5">
-                <?= $brand ?> menyediakan layanan
-                <a class="underline" href="https://jasatravel.web.id/" target="_blank" rel="noopener noreferrer">travel antar kota</a>
-                dari Cianjur ke berbagai kota di Pulau Jawa dan sebaliknya. Dengan layanan perjalanan yang praktis, kami membantu memenuhi kebutuhan transportasi untuk perjalanan pribadi, keluarga, pekerjaan, maupun keperluan lainnya.
+                <?= $brand ?> melayani <a target="_blank" class="underline" href="https://biotrans.id/">jasa travel</a> dari Jabodetabek ke Cirebon, Indramayu, dan Subang, serta sebaliknya. Jadwal teratur, armada terawat, dan penjemputan di lokasi Anda.
               </p>
 
               <p class="desc text-justify !text-slate-300 !mb-5">
-                Kami melayani perjalanan dari Cianjur menuju wilayah Jabodetabek, Bandung, Jawa Tengah, Yogyakarta, hingga Jawa Timur, serta perjalanan dari berbagai kota tersebut menuju Cianjur. Salah satu pilihan rute perjalanan adalah
-                <a href="https://biotrans.id/rute/travel-cianjur-surabaya/" class="underline" target="_blank" rel="noopener noreferrer">Travel Cianjur Surabaya</a>.
-                Silakan hubungi admin untuk memastikan ketersediaan rute, jadwal keberangkatan, dan tarif perjalanan.
-              </p>
-
-              <p class="desc text-justify !text-slate-300 !mb-5">
-                Untuk memberikan kemudahan bagi pelanggan, <?= $brand ?> menyediakan pilihan layanan transportasi yang dapat disesuaikan dengan kebutuhan perjalanan, baik untuk perjalanan antar kota maupun keperluan rombongan, di antaranya:
+                Untuk ketersediaan jadwal dan tarif, silakan hubungi admin kami.
               </p>
 
               <ul class="!list-item !list-disc text-slate-300 ml-5">
                 <li>Travel Antar Kota</li>
-                <li>Travel Door to Door</li>
-                <li>Carter Mobil Antar Kota</li>
-                <li>Carter Drop Off</li>
-                <li>Carter Antar Jemput Bandara</li>
-                <li>Carter Pulang Pergi (PP)</li>
-                <li>Sewa Mobil dengan Sopir</li>
-                <li>Perjalanan Pariwisata</li>
-                <li>City Tour</li>
-                <li>Perjalanan Ziarah</li>
-                <li>Transportasi Acara Keluarga dan Hajatan</li>
-                <li>Transportasi Perjalanan Bisnis</li>
-                <li>Perjalanan Privat</li>
-                <li>Pengiriman Paket Antar Kota</li>
+                <li>Door to Door</li>
+                <li>Carter Mobil</li>
+                <li>Antar Jemput Bandara</li>
+                <li>Carter Rombongan</li>
               </ul>
             </div>
           </div>
@@ -505,7 +494,7 @@ require_once __DIR__ . '/helper.php';
             </p>
           </div>
           <div
-            class="grid grid-cols-12 sm:gap-x-6 gap-y-8 [&>*]:overflow-hidden [&>img]:cursor-pointer [&>img]:w-full [&>img]:object-cover [&>img]:rounded-xl [&>img]:shadow-lg [&>img]:h-72 [&>img]:transition-all [&>img]:duration-700 [&>img]:brightness-50 hover:[&>img]:brightness-90 [&>img]:col-span-full">
+            class="grid grid-cols-12 gap-x-6 gap-y-8 [&>*]:overflow-hidden [&>img]:cursor-pointer [&>img]:w-full [&>img]:object-cover [&>img]:rounded-xl [&>img]:shadow-lg [&>img]:h-72 [&>img]:transition-all [&>img]:duration-700 [&>img]:brightness-50 hover:[&>img]:brightness-90 [&>img]:col-span-full">
             <?php if (count($galeri) > 0) : ?>
               <?php foreach ($galeri as $key => $item) : ?>
                 <img
@@ -515,14 +504,15 @@ require_once __DIR__ . '/helper.php';
                   loading="lazy"
                   src="<?= $domain . 'src/img/galeri/' . $item ?>"
                   class="<?php
-                          if ($key == 0) {
-                            echo 'sm:!col-span-12 !h-auto';
-                          } elseif ($key == 2 || $key == 3) {
-                            echo 'sm:!col-span-4';
-                          } elseif ($key == 1 || $key == 4) {
-                            echo 'sm:!col-span-8';
-                          }
-                          ?> [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
+                          echo '';
+                          // if ($key == 0) {
+                          //   echo 'sm:!col-span-12 !h-auto';
+                          // } elseif ($key == 2 || $key == 3) {
+                          //   echo 'sm:!col-span-4';
+                          // } elseif ($key == 1 || $key == 4) {
+                          //   echo 'sm:!col-span-8';
+                          // }
+                          ?> !h-auto aspect-square  md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
                   alt="galeri <?= $key + 1 ?>" />
               <?php endforeach; ?>
             <?php endif; ?>
@@ -539,7 +529,7 @@ require_once __DIR__ . '/helper.php';
           <div class="text-center inner-container">
             <h2 class="line-h2 text-white">Keunggulan memilih Travel Kami</h2>
             <p class="desc !text-slate-300 !mb-5">
-              Nikmati keunggulan layanan <?= $brand ?> yang mengutamakan kenyamanan, keamanan, dan ketepatan waktu di setiap perjalanan. Kami hadir dengan armada terawat, driver profesional, serta pelayanan ramah untuk memastikan pengalaman perjalanan yang lebih praktis, aman, dan menyenangkan bagi Anda.
+              Armada terawat, driver berpengalaman, dan jadwal yang tepat waktu. <?= $brand ?> siap mengantar Anda dengan nyaman dan aman.
             </p>
           </div>
           <div
@@ -772,7 +762,7 @@ require_once __DIR__ . '/helper.php';
   </main>
 
 
-  <?= require_once __DIR__ . '/template/footer.php'; ?>
+  <?php require_once __DIR__ . '/template/footer.php'; ?>
 
 
 </body>

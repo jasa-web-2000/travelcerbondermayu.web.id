@@ -7,7 +7,7 @@ require_once __DIR__ . '/../helper.php';
         title="whatsapp"
         href="<?= $link_whatsapp ?>"
         target="_blank"
-        class="fixed right-5 bottom-5 bg-green-700 hover:bg-green-600 transition-all duration-700 z-[99] rounded-full p-2">
+        class="border-2 border-white fixed right-5 bottom-5 bg-green-700 hover:bg-green-600 transition-all duration-700 z-[99] rounded-full p-2">
         <span class="hidden">Whatsapp</span>
         <svg
             aria-hidden="true"

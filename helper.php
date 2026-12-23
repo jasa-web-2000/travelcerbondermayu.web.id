@@ -2,18 +2,18 @@
 $domain = 'http://localhost/travelcerbondermayu.web.id/';
 $domain = 'https://travelcerbondermayu.web.id/';
 $brand = 'Travel Cerbon Dermayu';
-$baner = 'src/img/jasa-travel.avif';
+$baner = 'src/img/baner.webp';
 // $logoShared = 'src/img/jasa-travel.avif';
-$logo = 'src/img/logo.avif';
-$logoPanjang = 'src/img/logo.avif';
+$logo = 'src/img/logo.webp';
+// $logoPanjang = 'src/img/logo.avif';
 $bg_hero = 'src/img/background-hero-section.avif';
-$title = $brand . " - Jasa Travel Surabaya No. 1";
-$desc = $brand . " menawarkan Travel Surabaya Denpasar Semarang Jogja Jakarta dan puluhan kota-kota lainnya";
-$telp = '0852-3333-5833';
+$title = $brand . " - Jasa Travel Cirebon Indramayu Subang Jabodetabek";
+$desc = $brand . " melayani jasa travel Cirebon, Indramayu, Subang, dan Jabodetabek (Jakarta, Bogor, Depok, Tangerang, Bekasi, dan Bandara)";
+$telp = '0821-1248-491';
 // $telp2 = '0857-9190-4615';
-$alamat = 'Jl. Letjend. S. Parman No.36, Kec. Waru, Sidoarjo, Jawa Timur';
+$alamat = 'Kanci, Kec. Astanajapura, Kabupaten Cirebon, Jawa Barat';
 
-$iframe = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.9452696871203!2d112.72707737402081!3d-7.360032192649038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e4baf0c6a5d1%3A0x34d3ea9fe00b2a2b!2sJl.%20Letjend.%20S.%20Parman%20No.36%2C%20Krajan%20Kulon%2C%20Waru%2C%20Kec.%20Waru%2C%20Kabupaten%20Sidoarjo%2C%20Jawa%20Timur%2061256!5e0!3m2!1sid!2sid!4v1797685795883!5m2!1sid!2sid';
+$iframe = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.888555798998!2d108.6247563!3d-6.7834148999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e4190c2798a6f4f%3A0xd7b42e6fd3f5818e!2sJl.%20Nasional%201%2C%20Kanci%2C%20Kec.%20Astanajapura%2C%20Kabupaten%20Cirebon%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1798000572818!5m2!1sid!2sid';
 
 function res_telp(string $telp)
 {
@@ -61,139 +61,100 @@ $menu = [
 
 
 $rute = [
-    'Travel Surabaya Bali',
-    'Travel Surabaya Bangkalan',
-    'Travel Surabaya Banyuwangi',
-    'Travel Surabaya Batu',
-    'Travel Surabaya Bekasi',
-    'Travel Surabaya Blitar',
-    'Travel Surabaya Blora',
-    'Travel Surabaya Bogor',
-    'Travel Surabaya Bojonegoro',
-    'Travel Surabaya Bondowoso',
-    'Travel Surabaya Denpasar',
-    'Travel Surabaya Depok',
-    'Travel Surabaya Gresik',
-    'Travel Surabaya Jakarta',
-    'Travel Surabaya Jember',
-    'Travel Surabaya Jogja',
-    'Travel Surabaya Jombang',
-    'Travel Surabaya Kediri',
-    'Travel Surabaya Lamongan',
-    'Travel Surabaya Lumajang',
-    'Travel Surabaya Madiun',
-    'Travel Surabaya Magetan',
-    'Travel Surabaya Malang',
-    'Travel Surabaya Mojokerto',
-    'Travel Surabaya Nganjuk',
-    'Travel Surabaya Ngawi',
-    'Travel Surabaya Pacitan',
-    'Travel Surabaya Pamekasan',
-    'Travel Surabaya Pasuruan',
-    'Travel Surabaya Pati',
-    'Travel Surabaya Ponorogo',
-    'Travel Surabaya Probolinggo',
-    'Travel Surabaya Purwodadi',
-    'Travel Surabaya Sampang',
-    'Travel Surabaya Semarang',
-    'Travel Surabaya Sidoarjo',
-    'Travel Surabaya Situbondo',
-    'Travel Surabaya Solo',
-    'Travel Surabaya Sumenep',
-    'Travel Surabaya Tangerang',
-    'Travel Surabaya Trenggalek',
-    'Travel Surabaya Tuban',
-    'Travel Surabaya Tulungagung',
+    'Travel Cirebon Jakarta',
+    'Travel Indramayu Jakarta',
+    'Travel Subang Jakarta',
 
-    //
+    'Travel Cirebon Bogor',
+    'Travel Indramayu Bogor',
+    'Travel Subang Bogor',
 
-    'Travel Bali Surabaya',
-    'Travel Bangkalan Surabaya',
-    'Travel Banyuwangi Surabaya',
-    'Travel Batu Surabaya',
-    'Travel Bekasi Surabaya',
-    'Travel Blitar Surabaya',
-    'Travel Blora Surabaya',
-    'Travel Bogor Surabaya',
-    'Travel Bojonegoro Surabaya',
-    'Travel Bondowoso Surabaya',
-    'Travel Denpasar Surabaya',
-    'Travel Depok Surabaya',
-    'Travel Gresik Surabaya',
-    'Travel Jakarta Surabaya',
-    'Travel Jember Surabaya',
-    'Travel Jogja Surabaya',
-    'Travel Jombang Surabaya',
-    'Travel Kediri Surabaya',
-    'Travel Lamongan Surabaya',
-    'Travel Lumajang Surabaya',
-    'Travel Madiun Surabaya',
-    'Travel Magetan Surabaya',
-    'Travel Malang Surabaya',
-    'Travel Mojokerto Surabaya',
-    'Travel Nganjuk Surabaya',
-    'Travel Ngawi Surabaya',
-    'Travel Pacitan Surabaya',
-    'Travel Pamekasan Surabaya',
-    'Travel Pasuruan Surabaya',
-    'Travel Pati Surabaya',
-    'Travel Ponorogo Surabaya',
-    'Travel Probolinggo Surabaya',
-    'Travel Purwodadi Surabaya',
-    'Travel Sampang Surabaya',
-    'Travel Semarang Surabaya',
-    'Travel Sidoarjo Surabaya',
-    'Travel Situbondo Surabaya',
-    'Travel Solo Surabaya',
-    'Travel Sumenep Surabaya',
-    'Travel Tangerang Surabaya',
-    'Travel Trenggalek Surabaya',
-    'Travel Tuban Surabaya',
-    'Travel Tulungagung Surabaya',
+    'Travel Cirebon Depok',
+    'Travel Indramayu Depok',
+    'Travel Subang Depok',
+
+    'Travel Cirebon Tangerang',
+    'Travel Indramayu Tangerang',
+    'Travel Subang Tangerang',
+
+    'Travel Cirebon Bekasi',
+    'Travel Indramayu Bekasi',
+    'Travel Subang Bekasi',
+
+    'Travel Cirebon Bandara',
+    'Travel Indramayu Bandara',
+    'Travel Subang Bandara',
+
+
+    // 
+
+    'Travel Jakarta Cirebon',
+    'Travel Jakarta Indramayu',
+    'Travel Jakarta Subang',
+
+    'Travel Bogor Cirebon',
+    'Travel Bogor Indramayu',
+    'Travel Bogor Subang',
+
+    'Travel Depok Cirebon',
+    'Travel Depok Indramayu',
+    'Travel Depok Subang',
+
+    'Travel Tangerang Cirebon',
+    'Travel Tangerang Indramayu',
+    'Travel Tangerang Subang',
+
+    'Travel Bekasi Cirebon',
+    'Travel Bekasi Indramayu',
+    'Travel Bekasi Subang',
+
+    'Travel Bandara Cirebon',
+    'Travel Bandara Indramayu',
+    'Travel Bandara Subang',
 ];
 
 $kota = [
     [
-        'Surabaya',
-        'surabaya.jpg',
+        'Cirebon',
+        'cirebon.jpg',
     ],
     [
-        'jakarta',
+        'Indramayu',
+        'indramayu.jpg',
+    ],
+    [
+        'Subang',
+        'subang.jpg',
+    ],
+    [
+        'Jakarta',
         'jakarta.jpg',
     ],
     [
-        'Bali',
-        'bali.jpg',
+        'Bogor',
+        'bogor.jpg',
     ],
     [
-        'Solo',
-        'solo.jpg',
+        'Depok',
+        'depok.jpg',
     ],
     [
-        'Semarang',
-        'semarang.jpg',
+        'Tangerang',
+        'tangerang.jpg',
     ],
     [
-        'Jogja',
-        'jogja.jpg',
-    ],
-    [
-        'Tuban',
-        'tuban.jpg',
-    ],
-    [
-        'Banyuwangi',
-        'banyuwangi.jpg',
+        'Bandara',
+        'bandara.jpg',
     ],
 ];
 
 $galeri = [
-    'default/1.jpg',
-    'default/2.jpg',
-    'default/3.jpg',
-    'default/4.jpg',
-    'default/5.jpg',
-    'default/6.jpg',
+    '1.jpeg',
+    '2.jpeg',
+    '3.jpeg',
+    '4.jpeg',
+    '5.jpeg',
+    '6.jpeg',
 ];
 
 // $harga = [
@@ -207,102 +168,101 @@ $galeri = [
 $keunggulan = [
     [
         '🚗',
-        'Travel Surabaya ke Berbagai Kota',
-        $brand . ' melayani perjalanan dari Surabaya menuju berbagai kota tujuan seperti Jakarta, Bali, Semarang, Yogyakarta, Bandung, dan berbagai daerah lainnya. Kami siap menjadi pilihan perjalanan antar kota Anda.'
+        'Travel Tujuan Jabodetabek',
+        $brand . ' melayani perjalanan dari Jabodetabek menuju Cirebon, Indramayu, dan Subang, serta sebaliknya.'
     ],
 
     [
         '👨‍✈️',
-        'Driver Berpengalaman & Siap Melayani',
-        'Perjalanan jarak dekat maupun jauh didukung oleh pengemudi berpengalaman yang memahami berbagai rute perjalanan antar kota. Kami mengutamakan keselamatan, kenyamanan, dan kelancaran perjalanan Anda.'
+        'Driver Berpengalaman',
+        'Pengemudi yang paham rute pantai utara Jawa Barat. Perjalanan aman dan tepat waktu.'
     ],
 
     [
         '🏠',
-        'Layanan Antar Jemput Door to Door',
-        'Nikmati kemudahan layanan ' . $brand . ' dengan antar jemput dari alamat penjemputan hingga alamat tujuan sesuai area layanan. Tidak perlu repot datang ke terminal, sehingga perjalanan menjadi lebih praktis dan nyaman.'
+        'Antar Jemput Door to Door',
+        'Dijemput dari alamat Anda dan diantar sampai tujuan. Tidak perlu repot ke terminal.'
     ],
 
     [
         '🛣️',
-        'Layanan Pulang Pergi Antar Kota',
-        'Melayani perjalanan dari Surabaya menuju berbagai kota maupun sebaliknya, seperti Jakarta, Denpasar, Semarang, Yogyakarta, dan Bandung. Cocok untuk kebutuhan perjalanan keluarga, pekerjaan, liburan, maupun kunjungan ke luar kota.'
+        'Pulang Pergi (PP)',
+        'Layanan perjalanan pulang pergi untuk keluarga, pekerjaan, maupun liburan.'
     ],
 ];
-
 
 $testimonial = [
     [
-        'Andi Pratama',
-        'Surabaya - Jakarta',
-        'Perjalanan dari Surabaya ke Jakarta berjalan lancar. Driver ramah, perjalanan nyaman, dan penjemputan sesuai kesepakatan.'
+        'Agus Setiawan',
+        'Cirebon - Jakarta',
+        'Perjalanan dari Cirebon menuju Jakarta sangat nyaman. Penjemputan sesuai kesepakatan dan driver ramah selama perjalanan.'
     ],
     [
-        'Rina Amelia',
-        'Jakarta - Surabaya',
-        'Puas menggunakan layanan travel ini. Penjemputan dari Jakarta sampai Surabaya sangat praktis dan tidak perlu repot mencari kendaraan tambahan.'
+        'Nur Aisyah',
+        'Jakarta - Indramayu',
+        'Senang menggunakan layanan travel ini. Tidak perlu repot ke terminal karena bisa dijemput dan diantar sampai tujuan.'
     ],
     [
-        'Budi Santoso',
-        'Surabaya - Bali',
-        'Perjalanan ke Bali terasa nyaman. Driver berpengalaman dan pelayanan sangat membantu selama perjalanan.'
+        'Rizal Maulana',
+        'Indramayu - Bekasi',
+        'Booking mudah dan komunikasi dengan admin cukup responsif. Perjalanan menuju Bekasi berjalan lancar dan nyaman.'
     ],
     [
-        'Dewi Anggraini',
-        'Denpasar - Surabaya',
-        'Booking travel dari Denpasar menuju Surabaya cukup mudah. Pelayanan ramah dan perjalanan berjalan dengan baik.'
+        'Siska Permatasari',
+        'Depok - Cirebon',
+        'Sangat membantu untuk perjalanan pulang kampung. Driver ramah dan pengantaran sampai daerah tujuan membuat perjalanan lebih praktis.'
     ],
     [
-        'Fajar Nugroho',
-        'Surabaya - Semarang',
-        'Perjalanan dari Surabaya ke Semarang menyenangkan. Kendaraan nyaman dan driver memahami rute perjalanan.'
+        'Dedi Kurniawan',
+        'Subang - Tangerang',
+        'Pelayanan cukup memuaskan. Penjemputan jelas, kendaraan nyaman, dan perjalanan menuju Tangerang terasa lebih praktis.'
     ],
     [
-        'Siti Rahmawati',
-        'Yogyakarta - Surabaya',
-        'Sangat terbantu dengan layanan antar jemputnya. Tidak perlu datang ke terminal dan perjalanan menuju Surabaya terasa praktis.'
+        'Lina Marlina',
+        'Bogor - Indramayu',
+        'Perjalanan dari Bogor menuju Indramayu berjalan baik. Tidak perlu berganti kendaraan berkali-kali, jadi lebih nyaman membawa barang.'
     ],
     [
-        'Rizky Firmansyah',
-        'Surabaya - Bandung',
-        'Pelayanan bagus, komunikasi mudah, dan perjalanan dari Surabaya menuju Bandung berjalan lancar.'
+        'Hendra Gunawan',
+        'Cirebon - Jakarta Selatan',
+        'Sudah terbantu dengan layanan travel ini. Koordinasi penjemputan mudah dan driver cukup memahami perjalanan menuju Jakarta Selatan.'
     ],
     [
-        'Maya Putri',
-        'Bandung - Surabaya',
-        'Pengalaman perjalanan cukup memuaskan. Driver ramah dan layanan travel sangat membantu untuk perjalanan jarak jauh.'
+        'Fitri Handayani',
+        'Bekasi - Subang',
+        'Pemesanan tidak ribet dan pelayanan ramah. Perjalanan pulang ke Subang terasa nyaman karena dijemput langsung.'
     ],
 ];
-
 
 
 
 $faq = [
     [
-        "question" => "Apakah tersedia travel dari Surabaya ke luar kota?",
-        "answer" => "$brand melayani perjalanan antar kota dari Surabaya menuju berbagai daerah di Pulau Jawa dan Bali. Beberapa tujuan perjalanan meliputi Jakarta, Denpasar, Semarang, Yogyakarta, Bandung, dan kota-kota lainnya. Ketersediaan perjalanan dapat dikonfirmasi langsung melalui admin."
+        "question" => "Apakah tersedia travel dari Cirebon, Indramayu, dan Subang menuju Jabodetabek?",
+        "answer" => "$brand melayani perjalanan travel dari wilayah Cirebon, Indramayu, dan Subang menuju berbagai daerah di Jabodetabek. Tujuan perjalanan meliputi Jakarta, Bekasi, Depok, Tangerang, dan Bogor. Untuk memastikan jangkauan alamat dan ketersediaan perjalanan, silakan hubungi admin."
     ],
     [
-        "question" => "Bagaimana cara booking travel Surabaya?",
-        "answer" => "Booking travel $brand sangat mudah. Anda cukup menghubungi admin melalui WhatsApp $telp atau telepon, kemudian informasikan tanggal keberangkatan, alamat penjemputan, kota tujuan, nama penumpang, dan jumlah kursi yang dibutuhkan."
+        "question" => "Bagaimana cara booking travel Cerbon Dermayu?",
+        "answer" => "Pemesanan travel $brand sangat mudah. Anda cukup menghubungi admin melalui WhatsApp $telp, kemudian informasikan tanggal keberangkatan, lokasi penjemputan, kota tujuan, nama penumpang, dan jumlah kursi yang dibutuhkan."
     ],
     [
-        "question" => "Apakah travel Surabaya menyediakan penjemputan langsung ke rumah?",
-        "answer" => "Ya, $brand menyediakan layanan travel door to door dengan sistem antar jemput alamat sesuai jangkauan rute. Penumpang dapat dijemput dari lokasi yang telah disepakati dan diantar menuju alamat tujuan tanpa harus datang ke terminal atau pool."
+        "question" => "Apakah tersedia layanan travel door to door?",
+        "answer" => "Ya, $brand melayani perjalanan dengan sistem door to door sesuai jangkauan rute. Penumpang dapat dijemput dari alamat yang telah disepakati dan diantar menuju alamat tujuan sehingga perjalanan lebih praktis tanpa harus datang ke terminal."
     ],
     [
-        "question" => "Apakah bisa pesan travel menuju Surabaya dari kota lain?",
-        "answer" => "Tentu, $brand juga melayani perjalanan menuju Surabaya dari berbagai kota seperti Jakarta, Bali, Semarang, Yogyakarta, dan Bandung. Anda dapat menghubungi admin untuk menanyakan jadwal keberangkatan dan ketersediaan layanan dari kota asal."
+        "question" => "Apakah bisa pesan travel dari Jabodetabek menuju Cirebon, Indramayu, atau Subang?",
+        "answer" => "Tentu, $brand juga melayani perjalanan dari wilayah Jabodetabek menuju Cirebon, Indramayu, dan Subang. Anda dapat melakukan pemesanan dari Jakarta, Bekasi, Depok, Tangerang, maupun Bogor dengan mengonfirmasi jadwal dan lokasi penjemputan kepada admin."
     ],
     [
-        "question" => "Berapa harga tiket travel dari Surabaya ke kota tujuan?",
-        "answer" => "Harga tiket travel $brand berbeda-beda sesuai jarak perjalanan, kota tujuan, lokasi penjemputan, dan jenis layanan. Untuk mengetahui tarif travel Surabaya ke Jakarta, Bali, Semarang, Jogja, Bandung, atau rute lainnya, silakan hubungi admin melalui WhatsApp $telp."
+        "question" => "Berapa harga tiket travel Cirebon ke Jakarta?",
+        "answer" => "Tarif travel $brand menyesuaikan kota asal, lokasi tujuan, jarak perjalanan, dan jenis layanan yang dipilih. Harga perjalanan dari Cirebon, Indramayu, atau Subang menuju Jabodetabek dapat ditanyakan langsung melalui WhatsApp $telp untuk mendapatkan informasi tarif terbaru."
     ],
     [
-        "question" => "Apakah tersedia jadwal travel setiap hari?",
-        "answer" => "Jadwal keberangkatan travel $brand mengikuti rute dan ketersediaan armada maupun perjalanan. Untuk mengetahui jadwal travel Surabaya ke kota tujuan atau perjalanan menuju Surabaya, silakan konfirmasi tanggal keberangkatan kepada admin terlebih dahulu."
+        "question" => "Apakah travel Cerbon Dermayu berangkat setiap hari?",
+        "answer" => "Ketersediaan jadwal perjalanan $brand mengikuti rute, permintaan penumpang, dan ketersediaan armada. Untuk mengetahui jadwal keberangkatan dari Cirebon, Indramayu, Subang, maupun Jabodetabek, silakan konfirmasi tanggal perjalanan kepada admin."
     ],
 ];
+
 
 $gtag = <<<'HTML'
   <!-- Google Tag Manager -->

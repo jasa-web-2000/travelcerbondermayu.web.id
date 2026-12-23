@@ -3,13 +3,13 @@ require_once __DIR__ . '/../helper.php';
 ?>
 
 <header class="">
-    <div class="container !py-4">
+    <div class="container !py-0">
         <div class="flex justify-between">
             <div class="grid place-items-center">
                 <a href="<?= $domain ?>">
                     <img
-                        src="<?= $domain . $logoPanjang ?>"
-                        class="w-16 rounded m-auto"
+                        src="<?= $domain . ($logoPanjang ?? $logo) ?>"
+                        class="w-20 rounded m-auto"
                         alt="logo" />
                 </a>
             </div>

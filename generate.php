@@ -35,7 +35,7 @@ if (isset($argv[1])) {
 /* ------------------------------------------------------------
  | Mode build: loop semua rute dan simpan hasilnya.
  ------------------------------------------------------------ */
-require_once __DIR__ . '/template/helper.php';
+require_once __DIR__ . '/helper.php';
 
 $outDir = __DIR__ . '/rute';
 $ok     = 0;

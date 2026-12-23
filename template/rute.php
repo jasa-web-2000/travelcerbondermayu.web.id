@@ -2,7 +2,7 @@
 
 require_once __DIR__ . '/../helper.php';
 
-function e($s): string
+function e(string $s): string
 {
     return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');
 }
@@ -13,13 +13,13 @@ function e($s): string
  */
 function pecahRute(string $item): array
 {
-    $prefix = 'Travel Surabaya ';
-    if (strpos($item, $prefix) === 0) {
-        return ['asal' => 'Surabaya', 'tujuan' => substr($item, strlen($prefix))];
-    }
+    $rute = trim(substr($item, strlen('Travel ')));
+    $parts = explode(' ', $rute, 2);
 
-    $tengah = substr($item, strlen('Travel '), -strlen(' Surabaya'));
-    return ['asal' => $tengah, 'tujuan' => 'Surabaya'];
+    return [
+        'asal' => $parts[0] ?? '',
+        'tujuan' => $parts[1] ?? '',
+    ];
 }
 
 /* ------------------------------------------------------------
@@ -48,21 +48,14 @@ if ($judul === null) {
 
 $kotaLain = $asal === 'Surabaya' ? $tujuan : $asal;
 
-$pageTitle = $judul . ' Terbaik No 1 - ' . $brand;
-$pageDesc  = $judul . ' bersama ' . $brand . ' dengan layanan antar jemput door to door, driver berpengalaman, dan pemesanan mudah via WhatsApp.';
+$pageTitle = $judul . ' | Jemput di Alamat Anda | ' . $brand;
+$pageDesc  = 'Pesan ' . $judul . ' bersama ' . $brand . '. Jemput dari alamat Anda, driver yang paham rute, dan booking cukup lewat WhatsApp ' . $telp;
 $canonical = $domain . 'rute/' . urlencode($slug);
 
 $waText     = 'Halo admin, saya ingin booking ' . $judul . '. Mohon info jadwal dan tarifnya ' . $domain;
 $linkWaRute = 'https://wa.me/' . res_telp($telp) . '?text=' . urlencode($waText);
 
-$fotoFile = null;
-foreach ($kota as [$namaKota, $file]) {
-    if (strcasecmp($namaKota, $kotaLain) === 0) {
-        $fotoFile = $file;
-        break;
-    }
-}
-$fotoUrl = $fotoFile ? $domain . 'src/img/kota/' . $fotoFile : $domain . $bg_hero;
+$fotoUrl = $domain . $baner;
 
 $ruteLain = array_values(array_filter(
     $rute,
@@ -74,46 +67,61 @@ $ruteLain = array_slice($ruteLain, 0, 5);
 shuffle($ruteLain);
 $ruteLain = array_slice($ruteLain, 0, 5);
 
+$langkahPesan = [
+    ['Chat Kami', 'Kirim pesan via WhatsApp ' . $telp . ' dengan rute dan tanggal keberangkatan Anda.'],
+    ['Kirim Alamat', 'Sebutkan alamat jemput dan jumlah penumpang. Kami cek jadwal dan tarifnya.'],
+    ['Tunggu di Rumah', 'Driver datang ke alamat Anda sesuai jadwal yang sudah disepakati.'],
+];
+
+
+$judulTesti  = 'Pengalaman Penumpang Travel';
 $testiTampil = [
     [
-        'Andi Pratama',
+        'Agus Setiawan',
         $asal . ' - ' . $tujuan,
-        'Perjalanan ' . $judul . ' berjalan lancar. Driver ramah dan penjemputan sesuai jadwal.',
+        'Perjalanan ' . $judul . ' terasa nyaman. Penjemputan sesuai kesepakatan dan driver ramah selama perjalanan.',
     ],
     [
-        'Budi Santoso',
+        'Siti Nurhaliza',
         $asal . ' - ' . $tujuan,
-        'Perjalanan nyaman dari awal sampai tujuan. Admin juga cepat merespons pertanyaan.',
+        'Booking travel cukup mudah, admin komunikatif, dan perjalanan menuju ' . $tujuan . ' berjalan lancar.',
     ],
     [
-        'Rina Amelia',
+        'Rizal Maulana',
         $tujuan . ' - ' . $asal,
-        'Pelayanan ' . $judul . ' sangat membantu. Tidak perlu repot mencari kendaraan tambahan.',
+        'Puas dengan layanan travel ini. Perjalanan dari ' . $tujuan . ' menuju ' . $asal . ' terasa praktis tanpa harus berganti kendaraan.',
     ],
 ];
-$judulTesti  = 'Pengalaman Penumpang ' . $kotaLain;
 
 $faqRute = [
     [
         'question' => 'Berapa tarif ' . $judul . '?',
-        'answer'   => 'Tarif ' . $judul . ' bergantung pada jenis layanan, lokasi penjemputan, dan jumlah penumpang. Hubungi admin ' . $brand . ' di ' . $telp . ' untuk info tarif terbaru.',
+        'answer'   => 'Tarif bergantung jenis mobil, titik jemput, dan jumlah penumpang. Chat ' . $brand . ' di ' . $telp . ' untuk cek harga terbaru.',
     ],
     [
-        'question' => 'Apakah tersedia antar jemput door to door untuk ' . $judul . '?',
-        'answer'   => 'Tersedia. ' . $brand . ' menjemput penumpang dari alamat yang disepakati di area layanan dan mengantar hingga alamat tujuan, sesuai jangkauan rute.',
+        'question' => 'Bisa dijemput di depan rumah?',
+        'answer'   => 'Bisa, di area layanan kami. Sebutkan alamat penjemputan saat booking, dan driver akan datang ke titik tersebut sesuai jadwal.',
     ],
     [
-        'question' => 'Bagaimana cara memesan ' . $judul . '?',
-        'answer'   => 'Hubungi admin melalui WhatsApp ' . $telp . ', lalu sampaikan tanggal keberangkatan, alamat penjemputan, nama penumpang, dan jumlah kursi yang dibutuhkan.',
+        'question' => 'Cara booking ' . $judul . ' bagaimana?',
+        'answer'   => 'Kirim pesan WhatsApp ke ' . $telp . ' dengan tanggal, alamat jemput, dan jumlah kursi. Admin akan mengonfirmasi jadwal dan tarifnya.',
+    ],
+    [
+        'question' => 'Apakah bisa berhenti di tengah perjalanan?',
+        'answer'   => 'Bisa, selama tidak mengganggu jadwal penumpang lain. Sampaikan kebutuhan Anda ke admin sebelum keberangkatan.',
+    ],
+    [
+        'question' => 'Apakah ada bagasi untuk koper?',
+        'answer'   => 'Ada. Sebutkan jumlah dan ukuran bagasi saat booking agar admin bisa menyesuaikan kendaraannya.',
+    ],
+    [
+        'question' => 'Apakah perlu DP untuk booking?',
+        'answer'   => 'Silakan tanyakan ketentuan pembayaran ke admin saat konfirmasi jadwal, karena kebijakannya bisa berbeda untuk setiap rute.',
     ],
 ];
-$faqTampil = array_merge($faqRute, array_slice($faq, 0, 3));
 
-$langkahPesan = [
-    ['Hubungi Admin', 'Kirim pesan WhatsApp atau telepon ke admin kami untuk memulai pemesanan.'],
-    ['Konfirmasi Detail', 'Sampaikan tanggal keberangkatan, alamat penjemputan, nama penumpang, dan jumlah kursi.'],
-    ['Berangkat', 'Driver menjemput Anda sesuai jadwal yang sudah disepakati dan mengantar ke tujuan.'],
-];
+
+
 ?>
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
@@ -190,7 +198,7 @@ $langkahPesan = [
                         '@type' => 'Answer',
                         'text' => $f['answer'],
                     ],
-                ], $faqTampil),
+                ], $faqRute),
             ],
         ],
     ];
@@ -334,6 +342,45 @@ $langkahPesan = [
             </div>
         </section>
 
+        <!-- Galeri -->
+        <section class="bg-blue-50 py-20" id="galeri">
+            <div class="container">
+                <div class="">
+                    <div class="text-center inner-container">
+                        <h2 class="line-h2">Galeri Mobil Travel </h2>
+                        <p class="desc">
+                            Galeri ini menghadirkan berbagai koleksi foto unit, aktivitas, serta momen berkesan yang menjadi bagian dari perjalanan dan perkembangan kami.
+                        </p>
+                    </div>
+                    <div
+                        class="grid grid-cols-12 gap-x-6 gap-y-8 [&>*]:overflow-hidden [&>img]:cursor-pointer [&>img]:w-full [&>img]:object-cover [&>img]:rounded-xl [&>img]:shadow-lg [&>img]:h-72 [&>img]:transition-all [&>img]:duration-700 [&>img]:brightness-50 hover:[&>img]:brightness-90 [&>img]:col-span-full">
+                        <?php if (count($galeri) > 0) : ?>
+                            <?php foreach ($galeri as $key => $item) : ?>
+                                <img
+                                    onclick="window.open('<?= $domain . 'src/img/galeri/' . $item ?>', '_blank')"
+                                    width="100"
+                                    height="100"
+                                    loading="lazy"
+                                    src="<?= $domain . 'src/img/galeri/' . $item ?>"
+                                    class="<?php
+                                            echo '';
+                                            // if ($key == 0) {
+                                            //   echo 'sm:!col-span-12 !h-auto';
+                                            // } elseif ($key == 2 || $key == 3) {
+                                            //   echo 'sm:!col-span-4';
+                                            // } elseif ($key == 1 || $key == 4) {
+                                            //   echo 'sm:!col-span-8';
+                                            // }
+                                            ?> !h-auto aspect-square  md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
+                                    alt="galeri <?= $key + 1 ?>" />
+                            <?php endforeach; ?>
+                        <?php endif; ?>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Galeri -->
+
         <!-- Tanya Jawab -->
         <section class="my-gradient py-20">
             <div class="container">
@@ -344,7 +391,7 @@ $langkahPesan = [
                     </p>
                 </div>
                 <div class="grid grid-cols-1 md:!grid-cols-2 gap-8">
-                    <?php foreach ($faqTampil as $item) : ?>
+                    <?php foreach ($faqRute as $item) : ?>
                         <div class="rounded-xl border border-gray-200 bg-white p-6">
                             <h3 class="text-lg font-semibold text-gray-900 normal-case"><?= e($item['question']) ?></h3>
                             <div class="flex gap-5 mt-2">
@@ -361,8 +408,8 @@ $langkahPesan = [
         <?php if (count($ruteLain) > 0) : ?>
             <section class="container my-20" id="rute-lain">
                 <div class="text-center inner-container">
-                    <h2 class="line-h2">Rute Terkait <?= e($kotaLain) ?></h2>
-                    <p class="desc">Lihat rute lain yang melewati <?= e($kotaLain) ?>.</p>
+                    <h2 class="line-h2">Rute Travel Terkait</h2>
+                    <p class="desc">Lihat rute lain yang mungkin anda suka.</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-3">
                     <?php foreach ($ruteLain as $r) : ?>
