@@ -144,7 +144,7 @@ $kota = [
     ],
     [
         'Bandara',
-        'bandara.jpg',
+        'bandara-soetta.jpg',
     ],
 ];
 
