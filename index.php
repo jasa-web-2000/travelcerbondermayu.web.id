@@ -512,7 +512,7 @@ require_once __DIR__ . '/helper.php';
                           // } elseif ($key == 1 || $key == 4) {
                           //   echo 'sm:!col-span-8';
                           // }
-                          ?> !h-auto aspect-square  md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
+                          ?> !h-auto aspect-square  !col-span-6  md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
                   alt="galeri <?= $key + 1 ?>" />
               <?php endforeach; ?>
             <?php endif; ?>

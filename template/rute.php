@@ -299,48 +299,6 @@ $faqRute = [
             </div>
         </section>
 
-        <!-- Cara Pesan -->
-        <section class="bg-blue-50 py-20">
-            <div class="container">
-                <div class="text-center inner-container">
-                    <h2 class="line-h2">Cara Booking <?= e($judul) ?></h2>
-                    <p class="desc">Tiga langkah mudah untuk memesan perjalanan Anda.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <?php foreach ($langkahPesan as $i => $langkah) : ?>
-                        <div class="rounded-2xl bg-white border border-gray-200 p-7">
-                            <div class="my-gradient w-11 h-11 rounded-full flex items-center justify-center text-white font-bold mb-4">
-                                <?= $i + 1 ?>
-                            </div>
-                            <h3 class="mb-2"><?= e($langkah[0]) ?></h3>
-                            <p class="text-slate-600 leading-7"><?= e($langkah[1]) ?></p>
-                        </div>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimoni -->
-        <section class="container my-20">
-            <div class="text-center inner-container">
-                <h2 class="line-h2"><?= e($judulTesti) ?></h2>
-                <p class="desc">Pengalaman nyata dari penumpang kami.</p>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <?php foreach ($testiTampil as $t) : ?>
-                    <div class="rounded-xl border p-6 shadow-2xl">
-                        <p class="text-slate-500 text-[15px] leading-7 mb-5 testimoni-text"><?= e($t[2]) ?></p>
-                        <div class="flex gap-x-4 items-center">
-                            <img src="<?= e($domain) ?>src/img/group.png" alt="testimoni" class="w-10 border rounded-3xl p-1 bg-primary" />
-                            <div>
-                                <p class="font-semibold text-slate-800"><?= e($t[0]) ?></p>
-                                <p class="text-slate-500 text-sm"><?= e($t[1]) ?></p>
-                            </div>
-                        </div>
-                    </div>
-                <?php endforeach; ?>
-            </div>
-        </section>
 
         <!-- Galeri -->
         <section class="bg-blue-50 py-20" id="galeri">
@@ -371,7 +329,7 @@ $faqRute = [
                                             // } elseif ($key == 1 || $key == 4) {
                                             //   echo 'sm:!col-span-8';
                                             // }
-                                            ?> !h-auto aspect-square  md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
+                                            ?> !h-auto aspect-square !col-span-6 md:!col-span-4 [backdrop-filter:drop-shadow(2px_4px_6px_black)]"
                                     alt="galeri <?= $key + 1 ?>" />
                             <?php endforeach; ?>
                         <?php endif; ?>
@@ -380,6 +338,53 @@ $faqRute = [
             </div>
         </section>
         <!-- Galeri -->
+
+
+
+        <!-- Testimoni -->
+        <section class="container my-20">
+            <div class="text-center inner-container">
+                <h2 class="line-h2"><?= e($judulTesti) ?></h2>
+                <p class="desc">Pengalaman nyata dari penumpang kami.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <?php foreach ($testiTampil as $t) : ?>
+                    <div class="rounded-xl border p-6 shadow-2xl">
+                        <p class="text-slate-500 text-[15px] leading-7 mb-5 testimoni-text"><?= e($t[2]) ?></p>
+                        <div class="flex gap-x-4 items-center">
+                            <img src="<?= e($domain) ?>src/img/group.png" alt="testimoni" class="w-10 border rounded-3xl p-1 bg-primary" />
+                            <div>
+                                <p class="font-semibold text-slate-800"><?= e($t[0]) ?></p>
+                                <p class="text-slate-500 text-sm"><?= e($t[1]) ?></p>
+                            </div>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </section>
+
+
+        <!-- Cara Pesan -->
+        <section class="bg-blue-50 py-20">
+            <div class="container">
+                <div class="text-center inner-container">
+                    <h2 class="line-h2">Cara Booking <?= e($judul) ?></h2>
+                    <p class="desc">Tiga langkah mudah untuk memesan perjalanan Anda.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <?php foreach ($langkahPesan as $i => $langkah) : ?>
+                        <div class="rounded-2xl bg-white border border-gray-200 p-7">
+                            <div class="my-gradient w-11 h-11 rounded-full flex items-center justify-center text-white font-bold mb-4">
+                                <?= $i + 1 ?>
+                            </div>
+                            <h3 class="mb-2"><?= e($langkah[0]) ?></h3>
+                            <p class="text-slate-600 leading-7"><?= e($langkah[1]) ?></p>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+        </section>
+
 
         <!-- Tanya Jawab -->
         <section class="my-gradient py-20">
