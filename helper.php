@@ -266,12 +266,12 @@ $faq = [
 
 $gtag = <<<'HTML'
   <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T4GZKFCQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T4GZKFCQ"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    </script>
   <!-- End Google Tag Manager -->
 HTML;
 
